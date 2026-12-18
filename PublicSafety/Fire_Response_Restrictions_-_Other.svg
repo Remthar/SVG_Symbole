@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+<path d="M6.71 32 L31.99 6.69 L57.29 32 L31.99 57.31 L6.71 32Z" fill="#ffd938" stroke="none" fill-rule="evenodd"/>
+<path d="M31.99 8.13 L55.86 32 L31.99 55.87 L8.14 32 L31.99 8.13" fill="none" stroke="#000000" stroke-width="2.02" stroke-opacity="0.25"/>
+<path d="M28.72 47.47 C28.72 48.63 29.66 49.57 30.81 49.57 L32.88 49.57 C34.04 49.57 34.98 48.63 34.98 47.47 L34.98 45.4 C34.98 44.25 34.04 43.31 32.88 43.31 L30.81 43.31 C29.66 43.31 28.72 44.25 28.72 45.4 L28.72 47.47Z M28.84 13.95 L34.86 13.95 L34.86 40.42 L28.84 40.42 L28.84 13.95Z" fill="#4b4537" stroke="none" fill-rule="evenodd"/>
+</svg>
